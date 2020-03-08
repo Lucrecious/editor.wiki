@@ -16,11 +16,20 @@ Some entities are forcibly locked to the grid for translation and scale, like Re
 - [ ] **add**
   - [ ] `as <template>`
   - [ ] `at <cursor | selected | default>` (missing selected)
+  - [ ] Automatically select the added entity only
 ```
 add <entity> [as <template>] [at <cursor | selected | default>]
+
+ex:
+add region as grass at cursor
+add spawner at selected as spider
 ```
 
 - [ ] **set**
 ```
 set <entity> <property> <value>
+
+ex:
+set region collision grass
+set spawner char spider
 ```
