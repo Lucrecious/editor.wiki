@@ -13,7 +13,7 @@ Later, on the off-chance the game becomes popular enough that people might find 
 - Entity Types
   - [Regions](https://github.com/Lucrecious/editor/wiki/Regions)
     - Artifacts (Regions with set scale and tiles; for unique elements)
-  - Spawners (Player and enemy spawners)
+  - [Spawners](https://github.com/Lucrecious/editor/wiki/Spawners) (Player and enemy spawners)
     - Planners (Allow Roles for the spawners)
   - Interact Entities (Ladders, Switches, Buttons, Rails, Item Orbs, Signs, etc)
   - Action Entities (Doors, Rail shortcut revealers)
