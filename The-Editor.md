@@ -9,7 +9,7 @@ This wiki serves mostly as documentation for myself and as a todo list while in 
 Later, on the off-chance the game becomes popular enough that people might find it fun to create their own levels, I'll release a version for the public to-be bundled with a level-absent open-source version of the game.
 
 #### Navigation
-- User Editor Functions (Entity manipulation, keyboard shortcuts and terminal commands)
+- [User Editor Functions](https://github.com/Lucrecious/editor/wiki/User-Editor-Functions) (Entity manipulation, keyboard shortcuts and terminal commands)
 - Entity Types
   - Regions
     - Artifacts (Regions with set scale and tiles; for unique elements)
