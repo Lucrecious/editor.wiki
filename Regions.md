@@ -2,6 +2,11 @@ Regions are visual representations of in-game space being taken up. For example,
 
 Regions are always locked to the grid in translation and scale. Regions may add or subtract Tilesets.
 
+### Properties
+- [ ] texture - adds collision and the texture for the land (sound of things hitting it, footsteps mostly)
+- [x] tileset - sets the tileset for the region, it adapts to the tilesets already on the map for nice transitions
+- [ ] mode - ADD or SUBTRACT, add means it will add tiles to the tilemap of the tileset while subtract will remove tiles that are the given tileset
+
 ### To-do
 #### Regions
 - [ ] Regions are specific to TileSet Sets.
