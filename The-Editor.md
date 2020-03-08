@@ -11,7 +11,7 @@ Later, on the off-chance the game becomes popular enough that people might find 
 #### Navigation
 - [User Editor Functions](https://github.com/Lucrecious/editor/wiki/User-Editor-Functions) (Entity manipulation, keyboard shortcuts and terminal commands)
 - Entity Types
-  - Regions
+  - [Regions](https://github.com/Lucrecious/editor/wiki/Regions)
     - Artifacts (Regions with set scale and tiles; for unique elements)
   - Spawners (Player and enemy spawners)
     - Planners (Allow Roles for the spawners)
