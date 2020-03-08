@@ -1,5 +1,3 @@
-## The Editor 
-
 #### What is this
 This is the Gear Game editor. It's not supposed to be a standalone product, it is entirely dependant on the Gear Game assets and its shared-code.
 
