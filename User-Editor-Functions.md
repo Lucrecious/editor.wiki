@@ -6,7 +6,7 @@ Some entities are forcibly locked to the grid for translation and scale, like Re
 ### Keyboard Shortcuts
 - [x] **Enter:** Brings up the terminal
 - [x] **Esc:** Hides the terminal
-- [ ] **T:** Allows the user to test the level
+- [x] **T:** Allows the user to test the level
 - [ ] **Y:** Copies the entire selection
 - [ ] **P:** Pastes the entire selection on the cursor
 - [ ] **R:** Runs the last command from the editor
@@ -16,7 +16,7 @@ Some entities are forcibly locked to the grid for translation and scale, like Re
 - [ ] **add**
   - [ ] `as <template>`
   - [ ] `at <cursor | selected | default>` (missing selected)
-  - [ ] Automatically select the added entity only
+  - [x] Automatically select the added entity only
 ```
 add <entity> [as <template>] [at <cursor | selected | default>]
 
@@ -26,10 +26,13 @@ add spawner at selected as spider
 ```
 
 - [ ] **set**
+  - [x] `<entity> <property> <value>`
+  - [ ] `as <template>`
 ```
-set <entity> <property> <value>
+set [<entity> <property> <value> | as <template>]
 
 ex:
 set region collision grass
 set spawner char spider
+set region as grass
 ```
